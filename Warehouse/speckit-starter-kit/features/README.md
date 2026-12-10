@@ -16,7 +16,22 @@ No application code may be written unless it maps to a requirement in one of the
 
 | ID | File | Branch | Depends on |
 |----|------|--------|------------|
-| — | *Add `feature-1-….md` before implementation* | `feature/1-…` | — |
+| 1 | [feature-1-user-authorization.md](./feature-1-user-authorization.md) | `feature/1-user-authorization` | — |
+| 2 | [feature-2-company-and-warehouse-maintenance.md](./feature-2-company-and-warehouse-maintenance.md) | `feature/2-company-and-warehouse-maintenance` | 1 |
+| 3 | [feature-3-item-maintenance.md](./feature-3-item-maintenance.md) | `feature/3-item-maintenance` | 1 |
+| 4 | [feature-4-worker-maintenance.md](./feature-4-worker-maintenance.md) | `feature/4-worker-maintenance` | 1, 2 |
+| 5 | [feature-5-supplier-maintenance.md](./feature-5-supplier-maintenance.md) | `feature/5-supplier-maintenance` | 1, 3 |
+| 6 | [feature-6-customer-maintenance.md](./feature-6-customer-maintenance.md) | `feature/6-customer-maintenance` | 1 |
+| 7 | [feature-7-route-maintenance.md](./feature-7-route-maintenance.md) | `feature/7-route-maintenance` | 2, 4, 6 |
+| 8 | [feature-8-inventory-management.md](./feature-8-inventory-management.md) | `feature/8-inventory-management` | 2, 3, 4 |
+| 9 | [feature-9-supplier-orders.md](./feature-9-supplier-orders.md) | `feature/9-supplier-orders` | 2, 3, 5 |
+| 10 | [feature-10-supplier-order-receiving.md](./feature-10-supplier-order-receiving.md) | `feature/10-supplier-order-receiving` | 8, 9 |
+| 11 | [feature-11-put-away.md](./feature-11-put-away.md) | `feature/11-put-away` | 8, 10 |
+| 12 | [feature-12-customer-orders.md](./feature-12-customer-orders.md) | `feature/12-customer-orders` | 3, 6, 7, 8 |
+| 13 | [feature-13-order-picking.md](./feature-13-order-picking.md) | `feature/13-order-picking` | 8, 12 |
+| 14 | [feature-14-order-shipping.md](./feature-14-order-shipping.md) | `feature/14-order-shipping` | 7, 8, 13 |
+| 15 | [feature-15-order-delivery.md](./feature-15-order-delivery.md) | `feature/15-order-delivery` | 4, 14 |
+| 16 | [feature-16-manager-reports.md](./feature-16-manager-reports.md) | `feature/16-manager-reports` | 8, 10, 13, 14, 15 |
 
 New features: follow [framework.md](./framework.md#feature-spec-template) — **Status**, **Input**, **FR-00N**, **SC-00N**, **Key Entities**, Gherkin, **Agent implementation request**, **Definition of Done**.
 
